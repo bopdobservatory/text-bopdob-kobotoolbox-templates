@@ -1,6 +1,10 @@
-BOPD Observatory: KoboToolbox Survey Templates & Telemetry Infrastructure
+# Adré Frontier Observatory (AFO) - KoBoToolbox Templates
+*(Formerly operating as the Border Observatory for Peace and Development - BOPD)*
 
-An open-source repository hosting the official KoboToolbox survey structures, standard operating procedures, and data schema deployed by the Border Observatory for Peace and Development (BOPD) . This infrastructure supports localized, micro-regional field analytics across critical transborder corridors, specifically focusing on the Adré (Chad) – El Geneina (Sudan) border corridor.
+> **Institutional Transition Notice:** As of November 2026, this entity formally operates under its registered institutional designation, **Adré Frontier Observatory (AFO)**. All data collection architectures, XlsForm templates, and field enumeration protocols established under BOPD remain fully active and binding under AFO.
+
+An open-source repository hosting the official KoboToolbox survey structures, standard operating procedures, and data schema deployed by the Adré Frontier Observatory (AFO). This infrastructure supports localized, micro-regional field analytics across critical transborder corridors, specifically focusing on the Adré (Chad) – El Geneina (Sudan) border corridor.
+
 
 📊 Overview & Mission
 The BOPD Observatory operates as an independent open-data hub aimed at monitoring cross-border socioeconomic dynamics, conflict risks, and market telemetry to support global humanitarian response and regional stabilization. By utilizing flexible data models, this framework captures grassroots realities where traditional macro-level indicators fail.
