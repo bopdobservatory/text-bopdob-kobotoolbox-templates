@@ -13,3 +13,8 @@
 - **Files Added:** `afo_human_mobility_v1_clean.xlsx`, `afo_informal_economy_v1_clean.xlsx`, `afo_logistics_infrastructure_v1_clean.xlsx`, `afo_market_monitor_v1_clean.xlsx`, `afo_peace_mediation_v1_clean.xlsx`
 - **Continuity:** Legacy BOPD root files, `archive/bopd-legacy/`, and `legacy-bopd-v1` tag remain unchanged.
 
+## 2026-12-26 — Batch 2: Audit Log Synchronization (DFAF v2.0)
+
+- **Batch:** Batch 2 (modification/sync batch following the 5-template upload in `templates/afo/`)
+- **Framework:** DFAF v2.0
+- **Continuity:** Legacy BOPD root files, `archive/bopd-legacy/`, and `legacy-bopd-v1` tag remain unchanged.
